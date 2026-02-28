@@ -1,0 +1,6 @@
+openai
+sounddevice
+soundfile
+pyttsx3
+python-dotenv
+streamlit
